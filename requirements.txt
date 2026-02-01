@@ -1,0 +1,13 @@
+faiss-cpu
+google-genai 
+openpyxl
+python-dotenv
+pytube 
+langchain
+langchain-community
+langchain-google-genai 
+langchain-huggingface
+streamlit 
+sentence_transformers
+transformers
+youtube-transcript-api 
